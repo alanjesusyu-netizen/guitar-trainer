@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Guitar Trainer</title>
+
+<style>
+body{
+background:#111;
+color:white;
+font-family:Arial;
+display:flex;
+justify-content:center;
+align-items:center;
+height:100vh;
+margin:0;
+}
+
+#numero{
+font-size:180px;
+font-weight:bold;
+}
+
+button{
+padding:15px 30px;
+font-size:22px;
+border:none;
+border-radius:12px;
+margin-top:25px;
+cursor:pointer;
+}
+
+.contenedor{
+text-align:center;
+}
+</style>
+
+</head>
+<body>
+
+<div class="contenedor">
+
+<div id="numero">-</div>
+
+<button onclick="nuevoNumero()">
+Nuevo número
+</button>
+
+</div>
+
+<script>
+
+function nuevoNumero(){
+
+let n=Math.floor(Math.random()*6)+1;
+
+document.getElementById("numero").innerHTML=n;
+
+}
+
+nuevoNumero();
+
+</script>
+
+</body>
+</html>
